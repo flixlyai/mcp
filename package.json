@@ -1,0 +1,43 @@
+{
+  "name": "@flixly/mcp",
+  "version": "1.0.2",
+  "description": "Dependency-free stdio bridge to the hosted Flixly MCP service.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Flixly <support@flixly.ai>",
+  "homepage": "https://www.flixly.ai/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flixlyai/mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/flixlyai/mcp/issues"
+  },
+  "bin": {
+    "flixly-mcp": "bin/flixly-mcp.mjs"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "sideEffects": false,
+  "keywords": [
+    "flixly",
+    "ai",
+    "image-generation",
+    "video-generation",
+    "mcp",
+    "model-context-protocol",
+    "stdio"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "check:public": "node scripts/check-public.mjs",
+    "check": "npm run check:public && npm test"
+  }
+}
